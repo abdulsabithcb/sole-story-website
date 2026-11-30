@@ -216,15 +216,21 @@ a {
 	background-repeat: no-repeat;
 	background-size: 100%;
 	width: 49%;
-	height: 496px;
+	aspect-ratio: 2000/1500;
+	height: 100%;
 	color: white;
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-end;
+	align-items: flex-start;
+	
 }
 .home_img2 h3{
-	margin: 310px 20px 10px;
+	margin: 0px 20px 10px;
 	font-size: 23px;
 }
 .home_img2 h2{
-	margin: 0px 20px 25px;
+	margin: 0px 20px 15px;
 	font-size: 47px;
 	font-family: 'Copperplate Gothic Light';
 }
@@ -237,6 +243,7 @@ a {
 	background-color: black;
 	padding: 10px 30px;
 	margin-left: 20px;
+	margin-bottom: 30px;
 }
 .home_img3{
 	background-image: url("../img/Custom-BannerFuriaAir.jpg");
@@ -244,8 +251,10 @@ a {
 	background-size: 100%;
 	float: right;
 	width: 49%;
-	height: 496px;
+	aspect-ratio: 2000/1500;
 	margin-bottom: 20px;
+	display: flex;
+  	align-items: flex-end;
 }
 .home_img3 a{
 	color: white;
@@ -253,11 +262,10 @@ a {
 	background-color: black;
 	padding: 10px 30px;
 	margin-left: 20px;
+	margin-bottom: 30px;
 	font-weight: bold;
 	font-size: 30px;
-	width: 330px;
 	display: block;
-	margin-top: 410px;
 	font-family: 'Copperplate Gothic Light';
 }
 /*home media(from here)*/
@@ -329,7 +337,6 @@ a {
 	}
 	.home_img2{
 		width: 100%;
-		height: 323px;
 	}
 	.home_img2 h3{
 		margin-top: 222px;
@@ -341,23 +348,43 @@ a {
 	}
 	.home_img2 a{
 		font-size: 11px;
-		padding: 6px 0;
+		padding: 6px 150px;
 		display: block;
 		text-align: center;
 		margin-right: 30px;
+		
 	}
 	.home_img3{
 		width: 100%;
-		height: 320px;
+		height: 100%;
 		margin-bottom: 3px;
 	}
 	.home_img3 a{
 		font-size: 11px;
 		margin-top: 280px;
-		padding: 6px 0;
+		padding: 6px 136px;
 		display: block;
-		width: 375px;
 		text-align: center;
+	}
+}
+@media(max-width:360px){
+	
+	.activity_main h6{
+		font-size: 15px;
+	}
+	.activity_main p{
+		font-size: 9px;
+	}
+	.prodect_set1{
+	}
+	.prodect_set1 img{
+		width: 140px;
+	}
+	.home_img2 a{
+		padding: 6px 120px;
+	}
+	.home_img3 a{
+		padding: 6px 105px;
 	}
 }
 /*home media(till here)*/
