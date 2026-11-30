@@ -525,8 +525,7 @@ a {
 	border: 1px solid #8E8E8E;
 	border-radius: 4px;
 	font-size: 20px;
-	padding: 7px 0 7px 15px;
-	width: 350px;
+	padding: 7px 120px 7px 15px;
 }
 .input_sub{
 	display: block;
@@ -561,33 +560,60 @@ a {
 /*login media(from here)*/
 @media(max-width:425px){
 	.login_img1{
-		background-image: url();
+		background-image: url(none);
 		background-color: white;
 		height: 530px;
 	}
 	.contant_bg{
-		width: 100%
+		width: 100%;
 	}
 	.contant_bg img{
-		width: 125px;
+		
+	}
+	.contant_bg img{
+		height: 90px;
+		aspect-ratio: 997/515;
 		margin-top: -30px;
+		margin-bottom: 70px;
 	}
 	.contant_bg h6{
-		font-size: 22px;
-		margin: 20px 0 20px 40px;
+		font-size: 29px;
+		margin: 20px 0 30px 40px;
 	}
 	.input_det{
 		margin-left: 40px;
+		padding: 13px 50px;
+		margin-bottom: 30px;
+	}
+	.input_sub{
+		margin-top: 15px;
 	}
 	.policy{
 		margin-top: 60px;
+ 		text-align: center;
+		padding: 15px 0; 
 	}
 	.policy a{
 		color: #3CB9FB;
+		margin: 0 12px;
 	}
 	.tocreate{
 		width: 33.33333333333333%;
 		margin-left: -25px;
+	}
+}
+@media(max-width:360px){
+	.contant_bg img{
+		height: auto;
+		width: 150px;
+		margin-bottom: 30px;
+	}
+	.input_det{
+		padding-right: 10px;
+		margin-bottom: 20px;
+	}
+	.policy{
+		margin-top: 50px;
 	}
 }
 /*login media(till here)*/
