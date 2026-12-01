@@ -313,6 +313,9 @@ a {
 	}
 }
 @media(max-width : 425px ){
+	.heading_main{
+		margin: 0 20px 0 0;
+	}
 	.heading h1{
 		font-size: 22px;
 		margin-left: 25px;
@@ -352,12 +355,15 @@ a {
 		margin-top: 16px;
 		margin-bottom: 50px;;
 	}
-	.prodect_main h2{
+	.home_prodect_main{
+		margin-left: 20px;
+	}
+	.home_prodect_main h2{
 		font-size: 15px;
 /*		margin-left: 25px;	*/
 		margin-bottom: 20px;
 	}
-	.prodect_main a{
+	.home_prodect_main a{
 		font-size: 10px;
 		display: block;
 		margin-right: 0;
