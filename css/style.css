@@ -395,7 +395,7 @@ a {
 /*contact(from here)*/
 .email_img{
 	width: 70px;
-	margin-top: 40px;
+	margin-top: 40px;	
 }
 .para1{
 	font-weight: bold;
@@ -426,13 +426,13 @@ a {
 	padding-left: 8px;
 }
 .para3{
-	width: 230px;
+	width: 90%;
 }
 .para4{
-	width: 505px;
+	width: 95%;
 }
 .para5{
-	width: 505px;
+	width: 95%;
 	height: 70px;
 	padding-top: 8px;
 }
@@ -449,17 +449,44 @@ a {
 	height: 30px;
 }
 /*contact media(from here)*/
+@media(max-width:1150px){
+	.contact_text{
+		padding-left: 30px;
+	}
+}
+@media(max-width:800px){
+	.email_img{
+		width: 50px;	
+	}
+	.contact_text{
+		width: 100%;
+		padding-left: 50px;
+	}
+	.contact_main{
+		width: 100%;
+		padding-left: 50px;
+	}
+	.para1{
+		font-size: 35px;
+	}
+	.email_add{
+		font-size: 28px;
+	}
+	.para2{
+		font-size: 15px;
+	}
+}
 @media(max-width:425px){
 	.email_img{
 		width: 35px;	
 	}
 	.contact_text{
 		width: 100%;
-		margin-left: 60px;
+		padding-left: 50px;
 	}
 	.contact_main{
 		width: 100%;
-		margin-left: 60px;
+		padding-left: 50px;
 	}
 	.para1{
 		font-size: 16px;
@@ -480,14 +507,11 @@ a {
 	.contact_name{
 		width: 40%;
 	}
-	.para3{
-		width: 140px;
-	}
 	.para4{
-		width: 309px;
+		width: 76%;
 	}
 	.para5{
-		width: 309px;
+		width: 76%;
 	}
 }
 /*contact media(from here)*/
@@ -517,15 +541,20 @@ a {
 }
 .contant_bg h6{
 	font-size: 30px;
-	margin: 20px 0 20px 90px;
+	margin: 20px 0 20px 12%;
+}
+.form{
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
 }
 .input_det{
-	margin-left: 90px;
+	margin-left: 12%;
 	margin-bottom: 20px;
 	border: 1px solid #8E8E8E;
 	border-radius: 4px;
 	font-size: 20px;
-	padding: 7px 120px 7px 15px;
+	padding: 7px 32% 7px 15px;
 }
 .input_sub{
 	display: block;
@@ -620,19 +649,23 @@ a {
 /*login(till here)*/
 
 
-
 /*prodect page(from here)*/
+.prodect_set{
+	padding-left: 30px;
+}
 .prodect_main h1{
 	font-size: 40px;
 	margin: 30px 0 20px;
+	padding-left: 30px;
 }
 .prodect_set img{
-	width: 360px;
+	width: 90%;
 	background-color: darkgray;
 	padding: 0 30px;
 }
 .prodect_para1{
 	margin: 2px 0 10px;
+	width: 90%;
 }
 .prodect_para2{
 	font-weight: bold;
@@ -642,7 +675,7 @@ a {
 @media(max-width : 425px ){
 	.prodect_main h1{
 		font-size: 22px;
-		margin-left: 35px;
+		paddding-left: 35px;
 		margin-top: 20px;
 		margin-bottom: 10px;
 	}
@@ -650,10 +683,7 @@ a {
 		width: 46%
 	}
 	.prodect_set{
-		margin-left: 40px;
-	}
-	.prodect_set img{
-		width: 165px;
+		padding-left: 40px;
 	}
 	.prodect_para1{
 		font-size: 12px;
