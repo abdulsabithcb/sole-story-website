@@ -211,14 +211,16 @@ a {
 }
 .prodect_veiw a{
 	color: black;
+	margin-right: 7px;
 }
 .prodect_set1 img{
-	width: 360px;
+	width: 98%;
 	background-color: darkgray;
 	padding: 0 30px;
 }
 .home_para1{
 	margin: 2px 0 10px;
+	width: 98%;
 }
 .home_para2{
 	font-weight: bold;
@@ -240,11 +242,11 @@ a {
 }
 .home_img2 h3{
 	margin: 0px 20px 10px;
-	font-size: 23px;
+	font-size: 1.6vw;
 }
 .home_img2 h2{
 	margin: 0px 20px 15px;
-	font-size: 47px;
+	font-size: 3.1vw;
 	font-family: 'Copperplate Gothic Light';
 }
 .home_img2 a{
@@ -252,7 +254,7 @@ a {
 	font-family: 'Copperplate Gothic Light';
 	text-decoration: none;
 	font-weight: bold;
-	font-size: 30px;
+	font-size: 2.3vw;
 	background-color: black;
 	padding: 10px 30px;
 	margin-left: 20px;
@@ -277,11 +279,39 @@ a {
 	margin-left: 20px;
 	margin-bottom: 30px;
 	font-weight: bold;
-	font-size: 30px;
+	font-size: 2.3vw;
 	display: block;
 	font-family: 'Copperplate Gothic Light';
 }
 /*home media(from here)*/
+@media(max-width : 1170px ){
+	.heading_main{
+		margin: 0 33px;
+	}
+	.prodect_veiw a{
+		font-size: 17px;
+		font-weight: bold;
+	}
+	.activity_main h6{
+		font-size: 3vw;
+	}
+	.activity_main p{
+		font-size: 1.6vw;
+		font-weight: bold;
+	}
+	.activity_col{
+		width: 48%;
+		margin-right: 4%;
+	}
+	.activity_col2{
+		width: 48%;
+	}
+	.activity_col3{
+		width: 50%;
+		margin-top: 30px;
+		margin-left: 25%;
+	}
+}
 @media(max-width : 425px ){
 	.heading h1{
 		font-size: 22px;
@@ -299,48 +329,48 @@ a {
 		font-size: 21px;
 	}
 	.activity_main h6{
-		font-size: 20px;
+/*		font-size: 20px;*/
 	}
 	.activity_main p{
-		font-size: 11px;
+/*		font-size: 1px;*/
 	}
 	.activity_col{
 		border: solid 2px #636363;
-		width: 44%;
+		width: 48%;
 		margin: 0;
 	}
 	.activity_col2{
 		border: solid 2px #636363;
-		width: 44%;
+		width: 48%;
 		float: right;
 		margin: 0;
-		margin-right: 30px;
 	}
 	.activity_col3{
 		border: solid 2px #636363;
 		width: 46%;
-		margin-left: 93px;
+		margin-left: 25%;
 		margin-top: 16px;
 		margin-bottom: 50px;;
 	}
 	.prodect_main h2{
 		font-size: 15px;
-		margin-left: 25px;
+/*		margin-left: 25px;	*/
 		margin-bottom: 20px;
 	}
 	.prodect_main a{
 		font-size: 10px;
 		display: block;
-		margin-right: 35px;
+		margin-right: 0;
+/*		margin-right: 30px;*/
 	}
-	.prodect{
-		width: 47%
+	.home_prodect{
+		width: 50%;
 	}
 	.prodect_set1{
-		margin-left: 40px;
+/*		margin-left: 40px;*/
 	}
 	.prodect_set1 img{
-		width: 170px;
+/*		width: 170px;*/
 	}
 	.home_para1{
 		font-size: 12px;
@@ -365,7 +395,6 @@ a {
 		display: block;
 		text-align: center;
 		margin-right: 30px;
-		
 	}
 	.home_img3{
 		width: 100%;
@@ -375,7 +404,7 @@ a {
 	.home_img3 a{
 		font-size: 11px;
 		margin-top: 280px;
-		padding: 6px 136px;
+		padding: 6px 32vw;
 		display: block;
 		text-align: center;
 	}
@@ -383,21 +412,21 @@ a {
 @media(max-width:360px){
 	
 	.activity_main h6{
-		font-size: 15px;
+/*		font-size: 15px;*/
 	}
 	.activity_main p{
-		font-size: 9px;
+/*		font-size: 9px;*/
 	}
 	.prodect_set1{
 	}
 	.prodect_set1 img{
-		width: 140px;
+/*		width: 140px;*/
 	}
 	.home_img2 a{
-		padding: 6px 120px;
+		padding: 6px 33vw;
 	}
 	.home_img3 a{
-		padding: 6px 105px;
+		padding: 6px 29vw;
 	}
 }
 /*home media(till here)*/
